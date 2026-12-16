@@ -1,0 +1,124 @@
+.roleArt{display:none}
+@media (max-width:850px),(max-aspect-ratio:1/1){
+ :root{--pad:clamp(20px,5.75vw,48px);--mast:54px}
+ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+ body{overscroll-behavior-x:none}
+ a,button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+ button:active,a:active{opacity:.72}
+ header{height:var(--mast);padding-inline:var(--pad)}
+ header #menu,header #quick{min-height:44px;min-width:44px;font-size:clamp(13px,3.55vw,16px)}
+ header #menu{padding-right:0}
+ header .signature b{font-size:clamp(13px,3.7vw,17px)}
+ header .signature{min-width:0}
+ #home .cue{min-height:46px}
+ #home .cue i{height:39px;width:39px}
+ #home .credit{font-size:clamp(10px,2.7vw,14px);bottom:max(3svh,env(safe-area-inset-bottom))}
+ #career .careerMap{top:var(--mast);height:39px;margin-bottom:-39px;padding:0 var(--pad);z-index:5;gap:0;align-items:center;background:var(--k)}
+ #career .careerMap .step,#career .careerMap .step[aria-current]{display:flex;align-items:center;justify-content:center;animation:none;border:none;padding:0;gap:0;pointer-events:none;color:#b9b8b2}
+ #career .careerMap .step[aria-current]{color:var(--y)}
+ #career .careerMap .step b{font-size:clamp(12px,3.5vw,17px);letter-spacing:-.02em}
+ #career .careerMap .step :is(em,span){display:none}
+ #career .careerMap:after{height:2px;content:''}
+ #career article{scroll-margin-top:100px}
+ #career article>p:not(.result,.alumni),#people .bio>p,#market .reason p,#people #uipath-story p:not(:last-of-type),#off .family p:not(:last-child),#off .weekend p,#off .supper figcaption p,#contact .ambition p{font-size:clamp(16px,4.43vw,22px);line-height:1.415;letter-spacing:-.023em;text-wrap:pretty}
+ #career article h2,#people h2,#market h3,#ideas .note h3{word-break:normal;text-wrap:balance}
+ #uipath .dual>div{display:grid;grid-template-columns:58% 42%;padding:28px 0;align-items:center;row-gap:0}
+ #uipath .dual small{grid-column:1/-1;color:var(--y);font-size:12px;letter-spacing:.09em}
+ #uipath .dual h3{grid-column:1/-1;margin:.38em 0 .4em;font-size:clamp(23px,6.65vw,41px)}
+ #uipath .dual .roleArt{display:block;grid-column:2;grid-row:3/5;width:100%;height:clamp(100px,33vw,190px);pointer-events:none}
+ #uipath .dual strong{grid-column:1;align-self:end;font-size:clamp(44px,13.3vw,87px);line-height:1}
+ #uipath .dual span{align-self:start;font-size:clamp(13px,3.7vw,20px);line-height:1.25;letter-spacing:-.036em;padding-top:6px}
+ #uipath .dual p{grid-column:1/-1;max-width:none;line-height:1.42;text-wrap:pretty;margin-top:1em}
+ #uipath .personalQuota{margin-top:0}
+ #sap .dealTeam canvas{height:min(57vw,28svh)}
+ #sap .dealTeam span{font-size:clamp(13px,3.7vw,17px);text-wrap:balance}
+ #building #market p.decision{margin-top:1em;padding-top:.86em;font-size:clamp(28px,7.8vw,48px)}
+ #building #market p.decision span{margin-top:.55em;line-height:1.08}
+ #results .sector h4{font-size:clamp(15px,4vw,20px);line-height:1.3}
+ #results .sector>div{margin-top:20px}
+ #building #results .sector{padding-block:26px}
+ #building .collabs a{min-height:48px}
+ #people #hiring .cast,body:has(header:not(.away)) #people #hiring .cast{top:var(--mast);height:clamp(111px,18svh,210px);transition:none;transform:none!important}
+ #people #hiring .cast canvas{scale:1}
+ #hiring .traits .example p{line-height:1.4;font-size:clamp(16px,4.4vw,21px)}
+ #ideas .questions .note{gap:16px;padding:32px 0 clamp(58px,9svh,100px)}
+ #ideas .questions .note p{font-size:clamp(16px,4.4vw,22px);line-height:1.41}
+ #ideas .questions .note h3{font-size:clamp(27px,min(7.85vw,4.55svh),48px);line-height:1.055}
+ #ideas .visual{padding-top:var(--mast)}
+ #ideas .visual canvas{height:clamp(116px,23svh,270px)}
+ #off .supper .origin{padding-top:calc(var(--mast) + 32px);padding-bottom:1.2em}
+ #off .origin h3{margin-top:.5em}
+ #off .supper .family{padding-top:1em}
+ #contact .invite{padding:10svh var(--pad) 7svh}
+ #contact .invite h3{font-size:14.25vw;margin-bottom:4svh}
+ #contact .invite .email{font-size:clamp(20px,6vw,32px)}
+ #contact .links{margin-top:.7em}
+ #contact>.return{padding:18px 0 max(26px,env(safe-area-inset-bottom))}
+ #index,#overview{overscroll-behavior:contain}
+ #index a,#index .close,#overview .close{min-height:46px}
+ #overview .highlights{grid-template-columns:1.1fr .9fr 1fr}
+ #overview .highlights strong{font-size:clamp(19px,6.2vw,34px)}
+ #overview .highlights>div{font-size:clamp(12px,3.23vw,17px)}
+ #overview .summaryBody p{font-size:clamp(16px,4.25vw,21px);line-height:1.42}
+ #overview .links{padding-bottom:env(safe-area-inset-bottom)}
+}
+@media (orientation:portrait) and (max-width:850px){
+ #home .film .titles{bottom:15svh}
+ #home .film .titles h1{font-size:min(23.4vw,12.7svh)}
+ #home .film .job{font-size:clamp(12px,3.3vw,18px);margin-bottom:1.25em}
+ #home .leadText{bottom:max(10.5svh,70px)}
+ #home .leadText h2{font-size:min(8.7vw,5.3svh);line-height:1.01}
+ #home .leadText p{line-height:1.35;font-size:clamp(15px,min(4.4vw,2.25svh),23px);text-wrap:pretty}
+ #home .stamp{font-size:clamp(10px,2.67vw,14px);letter-spacing:.025em}
+ #home .degree{font-size:clamp(12px,3.3vw,19px);bottom:max(3svh,18px);border-top:1px solid #1116;padding-top:11px;right:var(--pad)}
+}
+@media(max-width:359px){
+ :root{--pad:16px}
+ header .signature b{font-size:12px}
+ #home .stamp{letter-spacing:0;font-size:9.5px}
+ #home .leadText p{font-size:14px}
+ #home .degree{font-size:11.5px}
+ #home .cue{gap:5px}
+ #home .credit{font-size:9px}
+}
+@media(max-height:550px) and (orientation:landscape){
+ #career .careerMap{display:none}
+ #people #hiring .cast{position:relative;top:0!important}
+ #home .leadText{bottom:auto}
+ #ideas .visual canvas{height:33svh}
+}
+@media(max-width:850px),(max-aspect-ratio:1/1){
+ #career article .meta{padding-right:0;justify-content:space-between;gap:14px;min-height:60px}
+ #career article .meta span{text-align:right;font-size:clamp(12.5px,3.55vw,18px);line-height:1.35;letter-spacing:-.012em}
+ #career article .meta img:first-child{max-width:37%;max-height:47px}
+ #building #results .revenue{container-type:inline-size;width:100%;min-width:0}
+ #building #results .revenue strong{font-size:30vw;font-size:36cqw;letter-spacing:-.076em;width:100%;padding-right:0}
+ #building #results .revenue>div{padding-bottom:18px}
+ #building #results .revenue p{margin-top:.55em}
+ #building #results .clients{min-width:0}
+ #ideas .questions .note strong{text-wrap:pretty}
+ #ideas .questions .note p{text-wrap:pretty}
+ #people #hiring .cast{background:linear-gradient(#111110 93%,transparent)}
+ #people #hiring .traits button{opacity:1;-webkit-text-fill-color:var(--y)}
+}
+@media (orientation:portrait) and (max-width:850px){
+ #index[open]{padding:calc(68px + env(safe-area-inset-top)) var(--pad) max(22px,env(safe-area-inset-bottom));justify-content:safe center}
+ #index[open]>a{min-height:clamp(50px,10.6svh,104px);font-size:clamp(20px,6.35vw,37px);letter-spacing:-.046em}
+ #index[open]>a canvas{width:1.6em;height:1.52em}
+ #index[open] .close{top:calc(10px + env(safe-area-inset-top))}
+ #index[open] .contentsName{top:calc(23px + env(safe-area-inset-top))}
+ #ideas .banquet{min-height:72svh;padding-top:115px;justify-content:flex-end}
+ #ideas .banquet h2{margin-top:18px}
+ #ideas .banquet .label{top:82px}
+ #ideas .tableau{height:min(78vw,39svh);margin-top:3svh}
+ #ideas .visual{margin-top:-3svh}
+}
+@media (orientation:portrait) and (max-width:850px){
+ #ideas .visual{isolation:isolate}
+ #ideas .visual:before{content:'';position:absolute;inset:0 calc(-1 * var(--pad));z-index:-1;background:var(--wine)}
+ #ideas .visual:after{left:calc(-1 * var(--pad));right:calc(-1 * var(--pad))}
+ #ideas .questions .note{min-height:54svh}
+ #ideas .questions .note:last-child{padding-bottom:10svh}
+ #people #hiring .cast{background:#111110}
+ #people #hiring .cast canvas{height:100%}
+}

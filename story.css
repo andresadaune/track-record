@@ -1,0 +1,137 @@
+/* Career interlude */
+#sap .aside{background:var(--w);color:var(--k);padding:clamp(22px,2.4vw,48px);margin:2em 0 .4em;border:0;isolation:isolate;overflow:hidden;position:relative}
+#sap .aside b{display:flex;justify-content:space-between;align-items:center;color:inherit;font-size:clamp(14px,1.1vw,22px);border-bottom:1px solid;padding-bottom:.9em}
+.aside small{font-size:inherit;font-weight:400}
+#sap .aside h3{font-size:7.7vw;line-height:1;letter-spacing:-.08em;margin:.23em 0;font-weight:700}
+#sap .aside p{max-width:38ch;line-height:1.32;margin:.72em 0 0;font-size:clamp(16px,1.33vw,28px)}
+#koncepts{scroll-margin-top:114px}
+#sap .aside h3{position:relative;text-align:left;white-space:nowrap}
+#sap .aside h3:after{content:'';position:absolute;right:0;top:50%;width:.79em;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(circle,#111 0 .015em,transparent .019em .052em);transform:translateY(-50%)}
+.motion .aside h3:after{transition:transform .65s cubic-bezier(.16,.7,.21,1)}
+.motion .aside.waiting h3:after{transform:translateY(-50%) scale(.25)}
+@media(prefers-reduced-motion:reduce){.motion .aside h3:after{transition:none}}
+.evolution .splitTeam{display:grid;grid-template-columns:4fr 1fr;padding:0 0 1.15em;border-top:0;gap:4px}
+.splitTeam span{border-top:6px solid var(--y);padding-top:.6em;white-space:nowrap;transition:opacity .55s}
+.splitTeam span:last-child{border-color:white}
+.motion .splitTeam.waiting span{opacity:.8}
+.regionTitle{font:700 clamp(15px,1.15vw,24px)/1.2 Type,Arial,sans-serif;display:flex;justify-content:space-between}
+#uipath>.regionTitle{margin:.8em 0 .4em;color:var(--y)}
+.regional strong{font-size:5.25vw;letter-spacing:-.075em}
+.personalQuota{margin:.5em 0 0;padding:1.25em;background:#f8f6ef;color:#111}
+.personalQuota .regionTitle{font-size:clamp(18px,1.7vw,32px);letter-spacing:-.055em;border-bottom:1px solid;padding-bottom:.7em}
+.personalQuota figcaption{margin-top:1.4em}
+.personalQuota #chart:before{mix-blend-mode:normal;border-color:#111}
+.personalQuota #chart>div:first-child{background-color:#ddd}
+.personalQuota .annual{border-color:#aaa}
+.personalQuota .annual b{color:#111;font-size:clamp(42px,4.4vw,84px)}
+.personalQuota .wins{margin:0;gap:10px;font-size:clamp(14px,1.15vw,22px)}
+.personalQuota .wins .marks img{filter:brightness(0)}
+#building .relations{display:block;padding:2vw 0;margin-top:3vw}
+.relations>div,.alliances>div{display:flex;justify-content:space-between;align-items:center;gap:20px}
+#building .relations .marks,.alliances .marks{margin:0}
+.alliances{border-top:1px solid;padding:3.3vw 0}
+.alliances b{font-size:clamp(33px,4.8vw,95px);letter-spacing:-.065em;line-height:.98;max-width:14ch;text-wrap:balance}
+.alliances .marks{gap:3vw}
+.alliances .marks a{display:flex;align-items:center;gap:3vw}
+.alliances .marks img{width:12vw;height:6vw;filter:brightness(0)}
+.alliances .marks img[alt="TÜV SÜD"]{width:9vw;height:9vw;filter:grayscale(1);transform:scale(1.34)}
+.motion .alliances .marks a{transition:translate .65s,opacity .45s}
+.motion .alliances .marks a:last-child{transition-delay:.12s}
+.motion .alliances.waiting a{translate:0 20px;opacity:.25}
+.papers{gap:4vw;margin:0}
+.paperLink{position:relative;padding:2.6vw 0;text-wrap:balance;align-items:center}
+.paperLink .cover{width:90%;justify-self:center}
+.paperLink:hover{text-decoration:none}
+.paperLink:hover small{text-decoration:underline;text-underline-offset:.25em}
+/* One material for hiring and the conversations */
+.traits .example canvas{width:100%;height:17vw;max-height:38svh;display:block}
+#ideas{padding-bottom:0}
+#ideas .label{margin-bottom:3vw}
+#ideas h2{font-size:clamp(68px,9.25vw,220px);line-height:.92;letter-spacing:-.078em;padding-bottom:.52em;margin:0}
+#ideas h2 em{font:italic 1.04em/.93 Georgia,serif;letter-spacing:-.08em;white-space:nowrap}
+.debates{display:grid;grid-template-columns:42% 1fr;gap:6vw;border-top:1px solid;align-items:start}
+.visual{position:sticky;--piece:min(40vw,62svh);top:calc(50svh - var(--piece)/2 + 9px);margin-top:calc(36svh - var(--piece)/2 - 20px);transform:none;align-self:start;display:grid;justify-items:center}
+.visual canvas{height:min(40vw,62svh);width:100%}
+.debateMeter{display:flex;gap:1em;font-size:14px;font-weight:bold;align-items:center;margin-top:1.5em}
+.debateMeter i{display:block;position:relative;width:9vw;height:2px;background:#ccc}
+.debateMeter i:before{content:'';background:#111;width:33.33%;height:100%;position:absolute;left:0;transform:translateX(calc(var(--reading,0) * 100%));transition:transform .35s}
+.questions{counter-reset:topic}
+#ideas .questions .note{display:flex;align-items:stretch;justify-content:center;flex-direction:column;gap:1.4em;padding:4vw 0;min-height:72svh;border-top:1px solid #19191966;counter-increment:topic}
+#ideas .note:first-child{border:0}
+#ideas .note:before{content:'0' counter(topic);align-self:flex-start;border-radius:50%;border:1px solid;display:grid;place-items:center;width:2.55em;height:2.55em;font-size:clamp(15px,1.2vw,24px);font-weight:bold;transition:background .3s}
+#ideas .reading:before{background:var(--y)}
+#ideas .note h3{align-self:auto;letter-spacing:-.063em;font-size:clamp(39px,4.3vw,96px);max-width:19ch}
+#ideas .note p{line-height:1.36;max-width:42ch}
+#off .track{height:92svh;min-height:580px;overflow:hidden}
+#off .track:before{background:linear-gradient(90deg,#01080ec9,transparent 78%),linear-gradient(0deg,#02050bc9,transparent 46%)}
+#off .weekend h2{font-size:min(6.6vw,10.7svh);line-height:.95;letter-spacing:-.069em}
+.weekend p{border-left:3px solid var(--y);padding-left:1em;max-width:34ch;margin:1.6em 0 0;font-size:clamp(18px,1.6vw,30px);line-height:1.3}
+.motion .weekend{transition:translate .75s ease-out,opacity .65s}
+.motion .weekend.waiting{translate:0 25px;opacity:.3}
+#off .supper{background:#f4e3c9}
+#off .supper h3{font-size:5.55vw;letter-spacing:-.065em;line-height:.97}
+#off .supper h3 br+em{font:italic 1.07em/1 Georgia,serif}
+#off .supper p{font-size:clamp(17px,1.42vw,29px);line-height:1.4}
+#contact p{max-width:39ch;line-height:1.35}
+#index{padding:clamp(22px,3vw,50px);width:min(845px,95vw)}
+#index .contentsName{display:block;padding-bottom:1.4em}
+#index>a{border-top:1px solid #0006;line-height:1.05;font-size:clamp(26px,min(3.35vw,5.2svh),65px);padding:.24em 0;letter-spacing:-.058em;transition:padding .24s}
+#index>a:after{content:'↘';float:right;font-size:.81em}
+#index>a:is(:focus-visible,:hover){padding-left:.24em;text-decoration:none}
+#index>a[data-current]:after{content:'●';font-size:.64em}
+#index .links{gap:1.4em;flex-wrap:wrap;margin:.1em 0 1em}
+#index .links a{line-height:1.5}
+#index .close{min-height:36px}
+@media(max-width:850px),(max-aspect-ratio:1/1){
+ #sap .aside{margin-inline:calc(-1 * var(--pad));padding:32px var(--pad);margin-top:1.3em}
+ .academy{text-wrap:balance}
+ #sap .aside b{gap:.7em;flex-wrap:wrap}
+ #sap .aside h3{font-size:min(17vw,108px)}
+ #sap .aside p{font-size:17px}
+ .splitTeam span{font-size:14px!important}
+ .regional strong{font-size:8.5vw}
+ .personalQuota{margin:12px calc(-1 * var(--pad)) -24px;padding:26px var(--pad) 32px}
+ .personalQuota #chart{height:145px}
+ .personalQuota .wins{font-size:15px}
+ .personalQuota .annual b{font-size:11.2vw}
+ #building .relations,.alliances{padding:26px 0}
+ .relations>div,.alliances>div{display:block}
+ #building .relations .marks,.alliances .marks{margin-top:22px;gap:7vw}
+ .alliances b{font-size:9.55vw;display:block}
+ .alliances .marks a{gap:6vw}
+ .alliances .marks img{width:23vw;height:10vw}
+ .alliances .marks img[alt="TÜV SÜD"]{width:17vw;height:16vw}
+ .papers{gap:22px;padding-bottom:32px}
+ .paperLink{padding-top:22px}
+ .traits .example canvas{height:min(44vw,24svh)}
+ #ideas .label{margin-bottom:26px}
+ #ideas h2{font-size:11vw;line-height:.98;padding-bottom:.6em}
+ #ideas h2 br{display:none}
+ #ideas h2 em{display:block;font-size:1.18em}
+ .debates{display:block}
+ .visual{background:var(--w);top:59px;margin:0;transform:none;z-index:2;border-bottom:1px solid #1113;padding:6px 0}
+ .visual canvas{height:clamp(110px,28svh,310px);max-width:84vw}
+ .debateMeter{display:none}
+ #ideas .questions .note{min-height:65svh;gap:16px;padding:32px 0;justify-content:center}
+ #ideas .questions .note h3{font-size:clamp(30px,8.5vw,57px)}
+ #ideas .note p{font-size:clamp(17px,4vw,21px)}
+ #ideas .note:before{width:2.15em;height:2.15em;font-size:14px}
+ #off .track{height:83svh;min-height:485px;padding-bottom:34px}
+ #off .weekend h2{font-size:min(11vw,7.6svh)}
+ .weekend p{font-size:17px;max-width:30ch;margin-top:20px}
+ #off .track img{object-position:55% 50%}
+ #off .track:before{background:linear-gradient(0deg,#010910 0%,#060910bb 32%,transparent 73%)}
+ #off .supper h3{font-size:12vw}
+ #off .dinner{height:min(77vw,50svh)}
+ #off .supper>div{padding-block:42px}
+ #contact p{font-size:17px}
+ #index .links{gap:.65em 1em}
+}
+@media(max-height:500px){
+ .visual{top:56px;transform:none;margin:0}
+ .visual canvas{height:30svh}
+ .debateMeter{display:none}
+ #ideas .questions .note{min-height:90svh}
+}
+#uipath .personalQuota .wins b{color:#111}
+#uipath .personalQuota #chart>div:first-child{background:#d4d3ce}

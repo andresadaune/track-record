@@ -1,0 +1,187 @@
+/* V4 • The Golden Thread */
+.motion #home{height:226svh}
+#home .film img{left:53%}
+#home .film .titles{width:100%;left:0;right:0;transform-origin:center}
+#home .titles h1{font-size:min(14.4vw,25svh);line-height:.96}
+#home .film .job{margin-bottom:1.6em}
+.arrivalDot,.raceDot,.spark,.wireDot{display:block;position:absolute;border-radius:50%;background:radial-gradient(circle at 30% 23%,#fffff0,#ffec55 18%,#ffdc19 47%,#d99800 84%,#ffde28);box-shadow:0 0 1.2em #ffda2966;aspect-ratio:1;pointer-events:none;z-index:3;translate:-50% -50%}
+header #quick{border-color:transparent;text-decoration:underline;text-underline-offset:.35em;text-decoration-color:currentColor}
+header #quick:hover{border-color:currentColor;text-decoration:none}
+#career .firstMove h2 em{font-size:min(9.85vw,17svh);margin-top:.11em;background-image:linear-gradient(90deg,rgba(255,222,40,var(--print,1)),rgba(255,222,40,var(--print,1))),url(bridge.jpg)}
+#career .firstMove h2 span{margin-top:.73em}
+#sap h2 em,#people #uipath-story h3 em{font:italic 1.04em/.98 var(--voice);display:block;letter-spacing:-.05em}
+#sap .convene i:nth-child(5),#people .convene i:nth-child(5){background:linear-gradient(45deg,#965700,#ffde28,#fff7ac,#c59b00)}
+#sap .dealTeam .convene{margin-bottom:1.9em}
+#datarobot .alumni{display:flex;gap:1em;align-items:center;margin-top:1.4em}
+.alumni img{width:clamp(42px,4vw,84px);filter:grayscale(1) brightness(0) invert(1)}
+.dual{display:grid;grid-template-columns:1fr 1fr;gap:1.6vw;margin-top:3em}
+.dual>div{border-top:1px solid #ffffff55;padding-block:1.3em;font-size:clamp(14px,1vw,20px)}
+#uipath .dual small{display:block;font:400 .9em Details,monospace;color:#ddd9cc}
+#uipath .dual h3{margin:.65em 0;letter-spacing:-.05em;font-size:clamp(22px,2.3vw,54px);max-width:10ch;line-height:1;min-height:2em}
+.dual strong{display:block;color:var(--y);font-size:5.25vw;letter-spacing:-.076em;line-height:1.12}
+#uipath .dual p{font-size:clamp(16px,1.25vw,26px);line-height:1.4;margin-top:1.3em;letter-spacing:-.026em}
+#uipath .personalQuota{margin-top:1em;padding-top:0;min-height:auto}
+#uipath .wins .marks{gap:2.5em;margin-top:1.8em}
+#uipath .wins .marks img{scale:1.23;transform-origin:left center}
+#building .pivot{position:relative}
+#building .arrivalDot{width:26px;left:var(--pad);top:2.7vw;translate:0 -50%}
+#building .decision{grid-column:1/-1;font:italic clamp(34px,4vw,80px)/1.08 var(--voice);letter-spacing:-.044em;max-width:30ch;margin:1.4em 0 0}
+#building #results{overflow:hidden}
+#building #results .revenue{z-index:1;position:relative;transform-origin:left center}
+#building #results .revenue strong{transform-origin:left center}
+#building #results .sector:last-child img{scale:1.18}
+#people #uipath-story{margin:0;grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:.84em 6vw}
+#people #uipath-story h3{font:700 5.3vw/.98 Type,Arial,sans-serif;grid-row:1/4;align-self:center;letter-spacing:-.068em}
+#people #uipath-story p{grid-column:2;margin:0}
+#people .principles dl.waiting>div{opacity:1;translate:none}
+#people .principles dl>div{position:relative}
+#people .principles .spark{width:14px;left:0;top:0}
+#hiring .cast{overflow:hidden}
+#hiring .cast canvas{scale:.86}
+#ideas .note strong{display:block;font:italic 1.37em/1.12 var(--voice);letter-spacing:-.035em;color:#ffe2ae;margin-top:.78em}
+#ideas .days{font-size:clamp(27px,3.8vw,82px);font-weight:bold;letter-spacing:-.06em;line-height:1}
+#ideas .days i{color:var(--y);font-style:normal;display:inline-block}
+#ideas .wireDot{width:13px;opacity:0}
+#ideas #opinion1,#ideas #opinion3{min-height:93svh}
+#off .track{position:relative}
+#off .raceDot{width:13px}
+#off .origin h3{letter-spacing:calc(-.064em + (1 - var(--warm,1))*.054em)}
+#contact{grid-template-rows:auto auto auto;overflow:clip;align-items:center;padding-bottom:0}
+#contact>div:first-child{padding-block:clamp(86px,11svh,200px)}
+#contact .ambition{max-width:36ch}
+#contact .firsts{margin-top:2.5em}
+#contact .firsts p{font:700 clamp(28px,3.25vw,76px)/1.03 Type,Arial,sans-serif;letter-spacing:-.06em;max-width:20ch;margin:.62em 0}
+#contact .firsts p:last-child{font-family:var(--voice);font-weight:400;font-style:italic;letter-spacing:-.044em}
+#contact #closing{align-self:start;position:sticky;top:14svh;margin:6vw 0 0;width:100%;height:min(49vw,74svh);max-height:none;display:block}
+#contact .invite{grid-column:1/-1;position:relative;width:100%;background:#0b0b0b;color:var(--w);padding:12svh var(--pad) 7svh;text-align:center;z-index:2}
+#contact .invite h3{font-size:min(14.1vw,24svh);line-height:.9;letter-spacing:-.077em;margin:0 auto 6svh;max-width:none;color:inherit}
+#contact .invite h3 em{font:italic 1.06em/.98 var(--voice);letter-spacing:-.068em}
+#contact .invite a,#contact .invite button{color:inherit}
+#contact .invite .email{font-size:clamp(20px,2.7vw,65px);line-height:1.3;border-color:currentColor}
+#contact .invite .email:hover{color:var(--y)}
+#contact .invite .links{display:flex;justify-content:center;gap:2em}
+#contact .question{display:inline-block;position:relative;margin-left:.05em}
+#contact .question:after{content:'';position:absolute;width:.163em;aspect-ratio:1;left:.015em;bottom:.107em;background:radial-gradient(circle at 35% 20%,#fffabd,#ffde28 38%,#e6a700);border-radius:100%;box-shadow:0 0 0 .022em #0b0b0b;transform:translateY(calc((1 - var(--land,1))*-1.6em))}
+#contact>.return{width:100%;position:relative;margin:0;padding:24px 0 44px;background:#0b0b0b;color:var(--w);border-top:1px solid #ffffff26;display:flex;justify-content:center;z-index:3}
+#contact>.return canvas{display:none}
+@media(min-width:851px) and (min-aspect-ratio:1/1){
+ #sap .dealTeam .convene{display:none}
+ #index .previewShape{scale:1.15}
+}
+@media(max-width:850px),(max-aspect-ratio:1/1){
+ #home .film img{left:51%}
+ #home .titles h1{font-size:min(23.6vw,13svh)}
+ #career .firstMove h2 em{font-size:min(23vw,141px)}
+ #career .firstMove h2 span{margin-top:.52em}
+ #uipath .dual{display:block;margin-top:1.8em}
+ #uipath .dual h3{min-height:auto;max-width:none;font-size:clamp(23px,6.6vw,44px)}
+ #uipath .dual strong{font-size:16vw}
+ #uipath .dual p{margin:.8em 0 0;font-size:clamp(16px,4.4vw,26px)}
+ #uipath .dual>div{font-size:16px;padding:1.55em 0}
+ #uipath .wins .marks{gap:2em}
+ #building .arrivalDot{width:17px;top:20px}
+ #building .pivot{padding-top:48px}
+ #building .decision{font-size:clamp(29px,7vw,46px);margin:1.1em 0 .4em}
+ #people #uipath-story{display:block}
+ #people #uipath-story h3{font-size:11.2vw}
+ #people #uipath-story p{margin-top:.8em}
+ #ideas #opinion1,#ideas #opinion3{min-height:67svh}
+ #contact #closing{position:relative;inset:auto;margin:0 auto 8vw;width:85vw;height:79vw}
+ #contact>div:first-child{padding-bottom:0}
+ #contact .invite h3{font-size:14vw}
+}
+@media(max-height:550px) and (orientation:landscape){
+ #home .titles h1{font-size:17svh}
+ #home .film .job{margin-bottom:0}
+}
+#people .principles dl{position:relative}
+#people #uipath-story .convene{display:flex;align-items:center;width:25vw;margin-bottom:1.6em;grid-column:1;grid-row:1;align-self:start;--assembly:1}
+#people #uipath-story h3{padding-top:2rem}
+#people #uipath-story p:first-of-type{grid-row:1}
+#people #uipath-story p:last-of-type{grid-row:3}
+#building .arrivalDot{z-index:5}
+#building #market{overflow:visible;z-index:4}
+#building .decision{padding-top:.8em;border-top:1px solid #2224}
+header.night{background:#0b0b0b!important;color:white!important}
+header.night button,header.night a{color:inherit!important}
+@media(max-width:850px),(max-aspect-ratio:1/1){
+ #people #uipath-story .convene{width:53vw}
+ #people #uipath-story h3{padding:0}
+}
+#ideas .days span{margin:.45em 0;display:flex;gap:.12em;width:5.7em}
+#ideas .days b{height:.1em;flex:1;background:var(--y);border-radius:1em}
+#ideas .days b~b{opacity:calc(1 - var(--week,1));transform:translateX(calc(-112% * var(--n,1) * var(--week,1)))}
+#ideas .days b:nth-child(3){--n:2}
+#ideas .days b:nth-child(4){--n:3}
+#ideas .days b:nth-child(5){--n:4}
+#contact .question{color:transparent;background:linear-gradient(to bottom,var(--w) 74%,transparent 74%);background-clip:text}
+#contact .question:after{left:.045em}
+#ideas .note strong{white-space:normal;text-wrap:balance}
+/* Director's cut */
+#sap .dealTeam .convene,.roleStage,.dealTeam canvas,#people .principles .spark{display:none}
+#sap .figures{justify-content:flex-start}
+#sap .figures>div{display:flex;gap:1em;align-items:center}
+#sap .figures>div:first-child strong{font-size:clamp(48px,5vw,110px);margin:0}
+#uipath .dual{display:block}
+#uipath .dual>div{padding-block:clamp(30px,5svh,85px)}
+#uipath .dual h3{max-width:none;min-height:0;font-size:clamp(29px,3.3vw,80px);margin:.36em 0}
+#uipath .dual strong{font-size:clamp(64px,7vw,155px)}
+#uipath .dual p{max-width:38ch}
+#building .socket:after{content:'';position:absolute;inset:-1%;border:solid .102em var(--y);border-radius:100%;opacity:var(--hollow,0)}
+#building #market p.decision{font:italic clamp(31px,4.25vw,92px)/1.07 var(--voice);letter-spacing:-.05em;max-width:32ch;margin:1.28em 0 .45em;padding-top:1.2em;text-wrap:pretty}
+#building #market p.decision span{font:700 .95em/1.04 Type,Arial,sans-serif;letter-spacing:-.059em;display:block;margin-top:.32em}
+#building #results .sector{padding:clamp(24px,2.4vw,48px) 0}
+#building #results .sector img{scale:1;max-width:90%;object-fit:contain}
+#results .sector img[alt="Mercedes-Benz"]{height:clamp(49px,4.7vw,110px)}
+#results .sector img[alt="Bosch"]{width:77%}
+#results .sector img.vector{filter:brightness(0) invert(1);mix-blend-mode:normal}
+#people #uipath-story h3{padding:0}
+#people #uipath-story p:last-of-type{font:700 clamp(26px,2.65vw,60px)/1.09 Type,Arial,sans-serif;letter-spacing:-.047em;margin-top:.45em}
+#uipath-story p em{font:italic 1.18em/1 var(--voice);color:#89371e}
+#off .supper .origin h3{letter-spacing:-.066em;position:relative;margin-top:.38em}
+#off .supper .origin h3 span{display:block;position:relative;padding:.12em 0 .13em;border-block:1px solid #20150966}
+#off .supper .origin h3 em{margin-left:.43em;letter-spacing:-.075em;font-size:1.09em;transform-origin:left;transform:translate(.02em,calc(.16em - .32em * var(--mix,1))) rotate(calc(-1deg - 4deg * var(--mix,1)));position:relative;text-shadow:0 1px 5px #f7e3cb}
+#contact .question:after{transform:translate(var(--dx,0px),var(--dy,0px)) scale(calc(1 + 1.35 * var(--ring,0))) rotate(calc(var(--ring,0) * 146deg));opacity:var(--show,1);mask:radial-gradient(transparent calc(var(--ring,0) * 43% - 2%),black calc(var(--ring,0) * 43%));box-shadow:0 0 .025em #39251042}
+@media(min-width:851px) and (min-aspect-ratio:1/1){
+ #people .principles{grid-column:1/-1;background:var(--w);position:relative;z-index:2}
+ #people .bio{align-self:center}
+ #people .principles dt canvas{width:90%;height:min(18vw,35svh)}
+ #people .principles dt{min-height:calc(min(18vw,35svh) + 2.6vw + 2.12em)}
+}
+@media(max-width:850px),(max-aspect-ratio:1/1){
+ #home .stamp{font-size:clamp(9px,2.5vw,14px);letter-spacing:.025em}
+ #sap .dealTeam canvas{display:block;width:100%;height:min(49vw,27svh);margin:0 auto 15px}
+ #uipath .roleStage{display:block;position:sticky;top:0;background:linear-gradient(#101010 87%,transparent);z-index:2;pointer-events:none;padding-top:8px}
+ .roleStage canvas{display:block;width:100%;height:clamp(100px,23svh,250px)}
+ #uipath .dual{margin:0}
+ #uipath .dual h3{font-size:clamp(23px,6.6vw,44px)}
+ #uipath .dual strong{font-size:16vw}
+ #building #market p.decision{font-size:clamp(28px,7.65vw,48px)}
+ #off .supper .origin{padding-top:30px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .sector.loaded img{animation:rise41 .55s both cubic-bezier(.15,.7,.25,1)}
+ .sector.loaded img+img{animation-delay:.11s}
+}
+@keyframes rise41{from{opacity:0;translate:0 13px}to{opacity:1;translate:0 0}}
+#contact .question{display:inline-block;width:.457em;height:.8em;vertical-align:baseline;background:none;color:var(--w);margin-left:.055em}
+#contact .question span{position:absolute;clip-path:inset(100%)}
+#contact .question svg{display:block;position:absolute;inset:auto 0 -.012em;width:100%;height:auto}
+#contact .question:after{bottom:-.014em;left:.012em}
+#building #market p.decision span{color:#12120f;white-space:normal;text-wrap:pretty}
+#building #market p.decision{min-width:0}
+#off .supper .origin h3 span{border-top:none}
+@media(min-width:851px) and (min-aspect-ratio:1/1){
+#people #portrait{height:clamp(55vw,96svh,67vw);min-height:570px}
+#people #portrait img{object-position:center 28%}
+}
+@media(max-width:850px),(max-aspect-ratio:1/1){
+ #uipath .roleStage{top:46px}
+ #uipath .roleStage canvas{height:clamp(115px,21svh,240px)}
+ #off .supper .origin{padding-top:56px}
+}
+@media(max-width:850px),(max-aspect-ratio:1/1){
+ #off .supper .origin{padding-top:78px}
+ #contact .question:after{box-shadow:0 0 0 1px #39251030}
+}
+@media (aspect-ratio:1/1){#people #portrait{height:119vw}}
